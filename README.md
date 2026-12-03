@@ -33,17 +33,18 @@ That left **331,124 sales** in a `clean_sales` view.
 - a subquery to find the counties where the average price is above the national average
 - a `LAG` window function to calculate the month-on-month change in average price
 
-**Dashboard in Power BI.** I exported the cleaned data and built a one-page dashboard with KPI cards, an average vs median trend line, and comparisons by property type and county. Slicers let you filter by property type or county, and every chart updates together. I checked the dashboard figures against my SQL output to make sure they matched.
+**Dashboard in Power BI.** I exported the cleaned data and built a one-page dashboard with KPI cards, an average vs median trend line by month, the share of sales by property type, and average price comparisons by property type and county. Slicers let you filter by property type or county, and every chart updates together. I checked the dashboard figures against my SQL output to make sure they matched.
 
 ## What I found
 
 - **Detached homes averaged £499K**, roughly 1.7 times the price of a terraced house (£300K). Flats (£289K) came out close to terraced homes, probably because so many flats are in London, which lifts their average.
+- **Semi-detached homes were the most common sale** (about 101K, or 30% of all sales), followed by terraced (29%) and detached (25%). Flats made up just 16%.
 - **Average prices dropped about 6.6% between January and May** (£369K to £345K), then climbed back to £363K by August.
 - **Greater London averaged £649K**, about 1.8 times the national average of £355K. Every county in the top 10 is in London or the South East.
 - **The median (£290K) is well below the average (£355K).** A relatively small number of very expensive sales pull the average up, so the median gives a better picture of what a typical home costs.
 
 ![Greater London view](dashboard_london.png)
-*The same dashboard filtered to Greater London.*
+*The same dashboard filtered to Greater London: 33,057 sales, an average of £649K and a median of £512K. The mix of homes is very different from the national picture. Flats make up about half of London sales (49.5%) and detached homes under 5%, and London detached homes averaged almost £1.2 million.*
 
 ## Things to keep in mind
 
